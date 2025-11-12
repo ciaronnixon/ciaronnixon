@@ -1,30 +1,34 @@
-## Hi there, I'm Ciaron 👋
+## Hi there 👋
 
-- 🔭 I’m currently working on Engineer Experience @ JPMC with a mix of software engineer coaching, developer advocacy and engineering leadership
+- 🔭 I’m currently working on Engineer Experience @ JPMC with a mix of software engineer coaching, developer advocacy and engineering management.
 - 🌱 I’m currently learning how AI is impacting software engineers and technology organisations
 - 📫 How to reach me: [in/ciaronnixon](https://www.linkedin.com/in/ciaronnixon/)
 
 ## Organisations I support
 
-[Software Lead Weekly](https://softwareleadweekly.com/)
+
 
 ## Lists I'm curating
 
-[Awesome Scottish Tech](https://github.com/ciaronnixon/awesome-scottish-tech)  P
-A collection of resources for technologists in Scotland
+[Awesome Scottish Tech](https://github.com/ciaronnixon/awesome-scottish-tech) A collection of resources for technologists in Scotland
 
 ## Newsletters I read
 
 [The Pragmatic Engineer](https://www.pragmaticengineer.com/newsletter)
 
+[Software Lead Weekly](https://softwareleadweekly.com/)
+
 ## Podcasts I listen to
 
 [80,000 Hours Podcast](https://podcastindex.org/podcast/747608)
 
+[Changelog](https://podcastindex.org/podcast/449674)
+
 ## Conferences I follow
 
-[LeadDev](https://leaddev.com/) [📺](hhttps://www.youtube.com/@LeadDev)
-DevOxx
+[LeadDev](https://leaddev.com/) and on [Youtube 📺](https://www.youtube.com/@LeadDev)
+
+[Devoxx](https://devoxx.com) and on [Youtube 📺](https://www.youtube.com/@DevoxxForever/videos)
 
 
 ## Books I recommend
